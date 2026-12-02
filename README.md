@@ -18,12 +18,21 @@ Requisitos:
 - `pygame-ce` (a versão moderna do Pygame; funciona onde o `pygame` clássico
   ainda não tem instalador)
 
+Para baixar do GitHub:
+
+```bash
+git clone https://github.com/KaioViniciusP/duelo-pixel.git
+cd duelo-pixel
+```
+
+Depois instale e rode:
+
 ```bash
 pip install -r requirements.txt
 python main.py
 ```
 
-Execute o comando de dentro da pasta `pedra_papel_tesoura`.
+Execute os comandos de dentro da pasta do projeto (onde está o `main.py`).
 
 > A fonte pixel já está inclusa em `assets/fonte.ttf`. Se o arquivo não existir,
 > o jogo usa uma fonte monoespaçada do sistema como reserva.
