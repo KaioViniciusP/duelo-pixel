@@ -23,15 +23,15 @@ A divisão oficial está em `ORGANIZACAO_TRIO.txt`. Resumindo:
 
 | Integrante | Responsabilidade |
 | --- | --- |
-| Aluno 1 | Lógica do jogo |
-| Aluno 2 | Estruturas de dados e visual |
-| Aluno 3 | Arquivos e integração |
+| Kaio | Lógica do jogo |
+| Gabriel | Estruturas de dados e visual |
+| Joelson | Arquivos e integração |
 
 Cada um apresenta a sua parte, mas **todos precisam saber o jogo inteiro** para responder perguntas.
 
 ---
 
-## Aluno 1 — Lógica do jogo
+## Kaio — Lógica do jogo
 
 **Arquivos:** `regras.py`, `config.py`, `telas/instrucoes.py` e o fluxo de `telas/partida.py`
 
@@ -57,7 +57,7 @@ Essa parte não desenha nada — só pensa.
 
 ---
 
-## Aluno 2 — Estruturas de dados e visual
+## Gabriel — Estruturas de dados e visual
 
 **Arquivos:** `dados.py`, `pixel.py`, `personagens.py`, `telas/menu.py` e `telas/preparacao.py`
 
@@ -86,7 +86,7 @@ Essa parte não desenha nada — só pensa.
 
 ---
 
-## Aluno 3 — Arquivos e integração
+## Joelson — Arquivos e integração
 
 **Arquivos:** `main.py`, `arquivo.py`, `telas/historico.py` e `telas/fim.py`
 
@@ -113,9 +113,9 @@ Essa parte não desenha nada — só pensa.
 
 | Ordem | Quem | O que faz |
 | --- | --- | --- |
-| 1 | Aluno 1 | Explica as regras e a máquina (1 min) |
-| 2 | Aluno 2 | Mostra o menu, a preparação e a arena (2 min) |
-| 3 | Aluno 3 | Joga uma partida e mostra o histórico salvo (2 min) |
+| 1 | Kaio | Explica as regras e a máquina (1 min) |
+| 2 | Gabriel | Mostra o menu, a preparação e a arena (2 min) |
+| 3 | Joelson | Joga uma partida e mostra o histórico salvo (2 min) |
 | 4 | Todos | Respondem as perguntas da professora |
 
 **Dica:** quem estiver jogando na hora da apresentação deve escolher uma partida **melhor de 3** para terminar rápido.
@@ -138,4 +138,4 @@ Essa parte não desenha nada — só pensa.
 - [ ] `pygame` instalado (`pip install -r requirements.txt`)
 - [ ] O jogo abre com `python main.py`
 - [ ] Deixar uma partida já salva no histórico para mostrar
-- [ ] Preencher os nomes da equipe no `README.md` e no `ORGANIZACAO_TRIO.txt`
+- [x] Nomes da equipe preenchidos: Kaio, Gabriel e Joelson

@@ -30,6 +30,15 @@ Execute o comando de dentro da pasta `pedra_papel_tesoura`.
 
 ---
 
+## Apresentação
+
+Todo o material para a apresentação está na pasta
+**[APRESENTACAO/](APRESENTACAO/README.md)**: regras, roteiro na tela, falas e
+divisão da equipe (Kaio, Gabriel e Joelson). Dá para apresentar direto do
+GitHub: abra o jogo no computador e navegue pelos arquivos links daquela página.
+
+---
+
 ## Controles
 
 ### Menu principal
@@ -181,13 +190,13 @@ Para começar um histórico do zero, apague o conteúdo de `historico.txt`.
 
 ## Equipe
 
-Projeto em trio — preencher com os nomes e funções:
+Projeto em trio:
 
 | Integrante | Função |
 | --- | --- |
-| Nome 1 | ... |
-| Nome 2 | ... |
-| Nome 3 | ... |
+| Kaio | Lógica do jogo (Aluno 1) |
+| Gabriel | Estruturas de dados e parte visual (Aluno 2) |
+| Joelson | Arquivos e integração (Aluno 3) |
 
 ---
 
