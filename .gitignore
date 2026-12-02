@@ -1,0 +1,13 @@
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

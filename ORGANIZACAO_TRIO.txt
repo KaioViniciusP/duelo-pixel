@@ -1,0 +1,36 @@
+﻿4. ORGANIZAÇÃO DO TRABALHO EM TRIO
+
+A divisão abaixo é uma sugestão para distribuir responsabilidades. Todos os
+integrantes devem participar da integração, dos testes e compreender o
+funcionamento completo do programa.
+
++---------------------------------+----------------------------------------------------------+
+| RESPONSABILIDADE INICIAL        | ATIVIDADES SUGERIDAS                                     |
++---------------------------------+----------------------------------------------------------+
+| Aluno 1 - Lógica do jogo        | Regras, condicionais, laços de repetição e fluxo das     |
+|                                 | partidas.                                                |
++---------------------------------+----------------------------------------------------------+
+| Aluno 2 - Estruturas de dados   | Listas, dicionários, tuplas, organização das funções e   |
+|                                 | parte visual.                                            |
++---------------------------------+----------------------------------------------------------+
+| Aluno 3 - Arquivos e integração | Leitura e escrita de arquivos, histórico, integração e   |
+|                                 | testes.                                                  |
++---------------------------------+----------------------------------------------------------+
+
+ARQUIVOS DE CADA INTEGRANTE
+
+Aluno 1   regras.py, config.py, telas/instrucoes.py e o fluxo de
+          telas/partida.py (escolha -> contagem -> revelação)
+Aluno 2   dados.py, pixel.py, personagens.py, telas/menu.py e
+          telas/preparacao.py
+Aluno 3   main.py, arquivo.py, telas/historico.py e telas/fim.py
+
+O QUE CADA UM FALA (cerca de 1 minuto)
+
+Aluno 1   As regras do jogo, a pontuação e os três níveis da máquina.
+Aluno 2   Os dados do jogo (listas, tuplas e dicionários) e o visual,
+          que é todo desenhado por código, sem imagens prontas.
+Aluno 3   Como o jogo funciona por dentro e como as partidas são
+          salvas e consultadas no arquivo historico.txt.
+
+As falas completas e o roteiro da apresentação estão em DOCUMENTACAO.md.
